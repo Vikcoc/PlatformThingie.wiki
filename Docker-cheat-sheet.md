@@ -1,3 +1,6 @@
+## Command to build image
+sudo docker build . -f Dockerfile.Dockerfile -t container_name
+
 ## Commands to reload container from tarball
 
 sudo docker stop container_name\
