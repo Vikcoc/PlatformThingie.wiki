@@ -6,7 +6,7 @@ The process goes something like this:
 1. [Acquire some form of computer](/Vikcoc/PlatformThingie/wiki/Hardware).
 2. Toggle the settings in the bios to allow for headless booting.
 3. [Install a suitable OS for a server](/Vikcoc/PlatformThingie/wiki/OS).
-4. Put a reverse proxy on it, I chose NGINX.
+4. [Put a reverse proxy on it](/Vikcoc/PlatformThingie/wiki/Reverse-proxy).
 5. Get a way to point the internet to your server. My ISP offers dynamic DNS for home connections and that suits.
 6. Get HTTPS. Let's encrypt is a good option.
 7. Start building the application.
