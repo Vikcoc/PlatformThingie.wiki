@@ -7,7 +7,7 @@ The process goes something like this:
 2. Toggle the settings in the bios to allow for headless booting.
 3. [Install a suitable OS for a server](/Vikcoc/PlatformThingie/wiki/OS).
 4. [Put a reverse proxy on it](/Vikcoc/PlatformThingie/wiki/Reverse-proxy).
-5. Get a way to point the internet to your server. My ISP offers dynamic DNS for home connections and that suits.
+5. Expose the server to the internet. See if your ISP has [DDNS](https://www.cloudflare.com/learning/dns/glossary/dynamic-dns/).
 6. Get HTTPS. Let's encrypt is a good option.
 7. Start building the application.
 8. Make containers with simple APIs for proofs of concepts. Play with docker and manually spooling up the application.
