@@ -14,4 +14,3 @@ The process goes something like this:
 9. Make a CI/CD pipeline. GitHub actions seems simple [enough](/Vikcoc/PlatformThingie/blob/main/.github/workflows/BuildAndTest.yml).
 10. [Install](/Vikcoc/PlatformThingie/wiki/Kubernetes-on-bare-metal) Kubernetes on the server.
 11. [Deploy](/Vikcoc/PlatformThingie/wiki/Deployment) on the cluster.
-12. Continue developing the application until satisfaction.
