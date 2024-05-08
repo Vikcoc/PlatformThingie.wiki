@@ -3,7 +3,7 @@
 ## This is a place for me to write the process of making and hosting the platform from A to Z
 
 The process goes something like this:
-1. Acquire some form of computer.
+1. [Acquire some form of computer](https://github.com/Vikcoc/PlatformThingie/wiki/Hardware).
 2. Toggle the settings in the bios to allow for headless booting.
 3. Install a suitable OS for a server, like Debian 12 with no GUI.
 4. Put a reverse proxy on it, I chose NGINX.
