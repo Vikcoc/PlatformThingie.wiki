@@ -3,8 +3,8 @@ I use [Nginx](https://www.nginx.com/resources/wiki/start/topics/tutorials/instal
 You may also want to use an administration portal like [Webmin](https://webmin.com/).\
 And to put the portal [behind](https://webmin.com/faq/#can-i-run-webmin-or-usermin-behind-reverse-proxy) the proxy.\
 \
-An example of Nginx config:\
-`
+An example of Nginx config:
+```
 http {
         server {
                 listen 80 default_server;
@@ -84,4 +84,4 @@ http {
 
         access_log /var/log/nginx/access.log;
 }
-`
+```
